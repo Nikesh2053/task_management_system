@@ -1,10 +1,10 @@
 
 
-# Python Task Management System
+# Task Management System
 
 ## 1. Project Overview
 
-The **Python Task Management System** is a command-line application developed using Python. It allows users to manage their daily tasks through a simple, interactive menu-driven interface.
+The **Task Management System** is a command-line application developed using Python. It allows users to manage their daily tasks through a simple, interactive menu-driven interface.
 
 The main purpose of this project is to demonstrate Python programming fundamentals, modular programming, functions, conditional statements, loops, and effective code organisation.
 
@@ -170,4 +170,4 @@ GitHub Repository:
 
 https://github.com/Nikesh2053/task_management_system
 
-# task_management_system
+
