@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "title": "Complete Python Assignment",
+        "description": "this is assignment first",
+        "status": "To Do",
+        "priority": "High",
+        "due_date": "1996-09-2"
+    },
+    {
+        "id": 2,
+        "title": "Study Python",
+        "description": "Practise functions and loops",
+        "status": "To Do",
+        "priority": "Medium",
+        "due_date": "2026-12-20"
+    }
+]
