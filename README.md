@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 
 # Python Task Management System
@@ -170,3 +171,6 @@ GitHub Repository:
 
 https://github.com/Nikesh2053/task_management_system
 
+=======
+# task_management_system
+>>>>>>> bd3214d9a52f1f7511401cb7c2c861311cf4fe0c
